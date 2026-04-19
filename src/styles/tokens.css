@@ -1,0 +1,28 @@
+﻿:root {
+  --primary: #013ef0;
+  --primary-strong: #0024a8;
+  --primary-glow: #4f80ff;
+  --primary-soft: #d8e4ff;
+  --white: #ffffff;
+  --background: #f4f8ff;
+  --surface: #ffffff;
+  --surface-tint: #edf3ff;
+  --text-main: #111f45;
+  --text-soft: #4f659f;
+  --line: #d0ddff;
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --container: 1140px;
+  --shadow-soft: 0 20px 42px rgba(1, 62, 240, 0.14);
+  --shadow-hover: 0 16px 30px rgba(1, 62, 240, 0.2);
+  --shadow-hover-strong: 0 22px 40px rgba(1, 62, 240, 0.3);
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-emphasis: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur-base: 240ms;
+  --dur-slow: 320ms;
+  --dur-reveal: 620ms;
+  --hover-lift: 2px;
+  --hover-lift-strong: 5px;
+}
